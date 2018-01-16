@@ -61,7 +61,7 @@ Content-Type: application/json
     "id": "투표 리스트의 voteId값"
 }
 ```
-#### 예
+#### 요정 바디
 ```json
 {
     "id": "3"
